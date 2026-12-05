@@ -1,0 +1,26 @@
+# Strict data-use compliance: NEVER upload project CSVs, audio, or raw labels
+*.csv
+*.mp3
+*.wav
+*.ogg
+*.flac
+Deep_Learning_Course_Project.pdf
+
+# Local caches and Python/Jupyter artifacts
+cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
