@@ -1,5 +1,8 @@
 # Urdu Podcast Emotion, Genre & Temporal Trend Analysis (Deep Learning Project — Phase 2)
 
+**Authors:** Talha Mehmood (`23F-0504`) & Abrar Fazal (`23F-0619`)  
+**Live Streamlit App:** https://urdu-podcast-emotion-trends-4fujryimx4m6lpgixkjiqd.streamlit.app/
+
 An end-to-end NLP & Deep Learning pipeline analyzing **emotion classification**, **genre classification**, and **temporal emotion dynamics** across Urdu podcast episodes, comparing weak LLM annotations (`Qwen`) against human gold-standard labels (`human_label`) and deploying the best emotion classifier as a CPU-ready Streamlit web application.
 
 > **Data Privacy Notice:** In compliance with the course data-use policy, **no raw podcast audio, episode CSVs, or ground-truth labels are included in this repository**. Only source code, reproducible experiment scripts, trained model weights (`best_emotion_model.pt`), and documentation are hosted here.
